@@ -37,7 +37,7 @@ Weights: `Wan-AI/Wan2.2-I2V-A14B`, `lightx2v/Wan2.2-Distill-Loras`
 `lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v` (`distill_models/distill_model.safetensors`
 and `loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors`).
 Revisions and full SHA-256 of every student file are in `results/receipts/physiq-checkpoint-provenance-20261205.json`.
-The Wan 2.2 low-noise LoRA and the Wan 2.1 LoRA are byte-identical as hosted:
+Our local copies were re-hashed after the runs and match. The Wan 2.2 low-noise LoRA and the Wan 2.1 LoRA are byte-identical:
 
 | Student file | SHA-256 (Hugging Face LFS) |
 | --- | --- |
