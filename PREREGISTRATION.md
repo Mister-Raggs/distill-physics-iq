@@ -19,3 +19,6 @@ Files: `preregistration/physics-iq-paper-plan.md` (Wan2.2) and `preregistration/
 Redactions in this public copy: internal storage paths and one sentence about the compute budget.
 Links to two internal working documents (a pilot plan and prior-art notes) were replaced by plain text.
 Nothing else was changed.
+
+Not specified in advance: the run-level sensitivity analysis (`physiq_sensitivity.py`), the 80%-power
+figure, the runtime table and the checkpoint hashes, added on 2026-12-05 in response to a pre-submission review.

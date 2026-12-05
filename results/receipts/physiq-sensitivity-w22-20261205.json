@@ -1,0 +1,30 @@
+{
+ "a": [
+  "student4-bpp-run_01",
+  "student4-bpp-run_02",
+  "student4-bpp-run_03",
+  "student4-bpp-run_04"
+ ],
+ "b": [
+  "teacher40-bpp-run_01",
+  "teacher40-bpp-run_02",
+  "teacher40-bpp-run_03",
+  "teacher40-bpp-run_04"
+ ],
+ "delta": 0.6484119520932055,
+ "runs_paired": true,
+ "setups_only": {
+  "ci95": [
+   -1.0381552955580027,
+   2.2798325193805726
+  ],
+  "se": 0.8371671419518847
+ },
+ "setups_and_runs": {
+  "ci95": [
+   -1.1806311852710218,
+   2.3746089659727
+  ],
+  "se": 0.9117011945728788
+ }
+}

@@ -13,6 +13,7 @@ Code, pre-registration documents, per-clip scores and analysis receipts for the 
 | `physiq_precision.py` | Per-entry setup CIs, design effect, resolvable gap between entries |
 | `physiq_motion.py` | Motion statistics from the scorer's binary masks |
 | `physiq_motion_curves.py` | Per-frame motion curves (paper Figure 4) |
+| `physiq_sensitivity.py` | Two-stage bootstrap over setups and runs (paper Appendix B) |
 | `preregistration/` | The analysis plans, each with its dated deviations log (see `PREREGISTRATION.md`) |
 | `results/*.md` | Result write-ups per phase |
 | `results/scores/` | Official scorer output per run (`<arm>-bpp-run_NN.csv`, `_metrics.json`), 23 runs |
