@@ -32,7 +32,7 @@
   "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v/distill_models/distill_model.safetensors": "12869d6856085d97cbf502fecbed85d1a67ce108174f95d82547497522479599",
   "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v/loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors": "8833bd4fd7c8eabebf0bc8ee5cfaf47f4f310ce116928a02c1adf8941dd4b0f1"
  },
- "note": "Hosted hashes are the files' LFS SHA-256; the local copies used in the runs were re-hashed on 2026-12-05 and all four match. LightX2V's load log for the Wan 2.1 LoRA run (2026-11-27) reports 'Applied 1262 LoRA weight adjustments out of 1262 possible' (487 low-rank pairs + 775 bias/norm offsets = all 1,749 tensors); see physiq-lora-keys-20261205.json for the static name/shape check.",
+ "note": "Hosted hashes are the files' LFS SHA-256; the local copies used in the runs were re-hashed on 2026-12-05 and all four match. LightX2V's load logs: on Wan 2.1 the shared LoRA applies 1262/1262 adjustments; on the Wan 2.2 low-noise expert 1054/1262, the 208 unapplied being exactly its 290 CLIP image-branch tensors. See physiq-lora-keys-20261205.json for the static name/shape check.",
  "local_copies": {
   "checked": "2026-12-05 (UTC), sha256sum on the notebook volume used for every run",
   "files": {
@@ -58,5 +58,17 @@
    }
   },
   "all_match_hosted": true
+ },
+ "lightx2v_load_logs": {
+  "source": "generation logs on the notebook volume (~/SageMaker/physiq/*.log), grep for lightx2v.utils.lora_loader:apply_lora",
+  "wan22_student (smoke-student4, gen-student4-run01, gen-student4-r234; identical in each)": [
+   "Applied 1095 LoRA weight adjustments out of 1095 possible  (high-noise LoRA)",
+   "Found 290 unused LoRA weights - this may indicate key mismatch  (low-noise LoRA; sampled keys all cross_attn.k_img / v_img / norm_k_img)",
+   "Applied 1054 LoRA weight adjustments out of 1262 possible  (low-noise LoRA)"
+  ],
+  "wan21_lora_student (gen-w21student4lora-r1)": [
+   "Applied 1262 LoRA weight adjustments out of 1262 possible"
+  ],
+  "reconciliation": "The 290 image-branch tensors form 208 adjustments (k_img 80, v_img 80, norm_k_img 40, img_emb 8); 1262 - 208 = 1054."
  }
 }
