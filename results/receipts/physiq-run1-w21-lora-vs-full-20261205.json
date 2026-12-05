@@ -1,0 +1,106 @@
+{
+ "a": [
+  "w21student4lora-bpp-run_01"
+ ],
+ "b": [
+  "w21student4-bpp-run_01"
+ ],
+ "resamples": 10000,
+ "seed": 0,
+ "ci_level": 95.0,
+ "verified_per_run": {
+  "w21student4lora-bpp": [
+   28.20351691873969
+  ],
+  "w21student4-bpp": [
+   23.73391451525019
+  ]
+ },
+ "verified_mean_sd": {
+  "w21student4lora-bpp": [
+   28.20351691873969,
+   null
+  ],
+  "w21student4-bpp": [
+   23.73391451525019,
+   null
+  ]
+ },
+ "contrast": {
+  "delta": 4.469602403489501,
+  "ci": [
+   3.1569993328708263,
+   5.988754202282502
+  ],
+  "ci_level": 95.0,
+  "setups_a_better": 57,
+  "setups_b_better": 9,
+  "setups": 66,
+  "reading": "difference"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": 6.09508919909061,
+   "ci": [
+    4.1522058510043465,
+    8.18229059886129
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 52,
+   "setups_b_better": 12,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": 2.272944487410665,
+   "ci": [
+    0.17507494835098195,
+    4.709679487458466
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 42,
+   "setups_b_better": 22,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": 4.33488308821188,
+   "ci": [
+    2.892204798514344,
+    5.947901707646459
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 55,
+   "setups_b_better": 9,
+   "setups": 66
+  },
+  "mse": {
+   "delta": 5.175492839244849,
+   "ci": [
+    3.4572652089029576,
+    7.111631375509369
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 61,
+   "setups_b_better": 5,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "w21student4lora-bpp": 43.74821112973825,
+   "w21student4-bpp": 37.65312193064764
+  },
+  "spatiotemporal": {
+   "w21student4lora-bpp": 19.410087274515302,
+   "w21student4-bpp": 17.13714278710463
+  },
+  "weighted_spatial": {
+   "w21student4lora-bpp": 23.821153691902367,
+   "w21student4-bpp": 19.486270603690485
+  },
+  "mse": {
+   "w21student4lora-bpp": 25.834615578802843,
+   "w21student4-bpp": 20.659122739557997
+  }
+ },
+ "location_better_timing_worse": false
+}

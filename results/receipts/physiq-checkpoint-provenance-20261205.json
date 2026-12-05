@@ -1,0 +1,16 @@
+{
+ "checked": "2026-12-05 (UTC), Hugging Face API: repository commits and LFS metadata",
+ "repositories": {
+  "Wan-AI/Wan2.2-I2V-A14B": {"revision": "206a9ee1b7bf", "revision_date": "2025-08-07", "downloaded": "2026-11-05", "commits_after_download": 0},
+  "lightx2v/Wan2.2-Distill-Loras": {"revision": "57adea585d1d", "revision_date": "2026-10-16", "downloaded": "2026-11-05", "commits_after_download": 0},
+  "Wan-AI/Wan2.1-I2V-14B-480P": {"revision": "6b73f84e6637", "revision_date": "2025-02-26", "downloaded": "2026-11-23", "commits_after_download": 0},
+  "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v": {"revision": "9bedb7ceaf40", "revision_date": "2026-10-16", "downloaded": "2026-11-23", "commits_after_download": 0}
+ },
+ "student_files_sha256": {
+  "lightx2v/Wan2.2-Distill-Loras/wan2.2_i2v_A14b_high_noise_lora_rank64_lightx2v_4step_1022.safetensors": "887c3bdeb74e83859c920438e16ca31f39ab18ce189abc5f0e36f8348c5bbb19",
+  "lightx2v/Wan2.2-Distill-Loras/wan2.2_i2v_A14b_low_noise_lora_rank64_lightx2v_4step_1022.safetensors": "8833bd4fd7c8eabebf0bc8ee5cfaf47f4f310ce116928a02c1adf8941dd4b0f1",
+  "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v/distill_models/distill_model.safetensors": "12869d6856085d97cbf502fecbed85d1a67ce108174f95d82547497522479599",
+  "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v/loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors": "8833bd4fd7c8eabebf0bc8ee5cfaf47f4f310ce116928a02c1adf8941dd4b0f1"
+ },
+ "note": "Hashes are the hosted files' LFS SHA-256. The local copies used in the runs were downloaded from these revisions and not re-hashed. LightX2V's load log for the Wan 2.1 LoRA run (2026-11-27) reports 'Applied 1262 LoRA weight adjustments out of 1262 possible' (487 low-rank pairs + 775 bias/norm offsets = all 1,749 tensors); see physiq-lora-keys-20261205.json for the static name/shape check."
+}

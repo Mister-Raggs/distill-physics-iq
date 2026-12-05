@@ -1,7 +1,7 @@
-# Same Distillation, Different Physics: code and data
+# Different Students, Different Physics: code and data
 
 Code, pre-registration documents, per-clip scores and analysis receipts for the paper
-*Same Distillation, Different Physics: Teacher–Student Comparisons on Physics-IQ Verified*
+*Different Students, Different Physics: Teacher–Student Comparisons on Physics-IQ Verified*
 (arXiv: TODO).
 
 ## What is here
@@ -14,6 +14,7 @@ Code, pre-registration documents, per-clip scores and analysis receipts for the 
 | `physiq_motion.py` | Motion statistics from the scorer's binary masks |
 | `physiq_motion_curves.py` | Per-frame motion curves (paper Figure 4) |
 | `physiq_sensitivity.py` | Two-stage bootstrap over setups and runs (paper Appendix B) |
+| `physiq_lora_keys.py` | Matches a LoRA's tensors to a base model's parameters from safetensors headers (paper Appendix C) |
 | `preregistration/` | The analysis plans, each with its dated deviations log (see `PREREGISTRATION.md`) |
 | `results/*.md` | Result write-ups per phase |
 | `results/scores/` | Official scorer output per run (`<arm>-bpp-run_NN.csv`, `_metrics.json`), 23 runs |
@@ -35,6 +36,15 @@ Weights: `Wan-AI/Wan2.2-I2V-A14B`, `lightx2v/Wan2.2-Distill-Loras`
 (`wan2.2_i2v_A14b_{high,low}_noise_lora_rank64_lightx2v_4step_1022`), `Wan-AI/Wan2.1-I2V-14B-480P`,
 `lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v` (`distill_models/distill_model.safetensors`
 and `loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors`).
+Revisions and full SHA-256 of every student file are in `results/receipts/physiq-checkpoint-provenance-20261205.json`.
+The Wan 2.2 low-noise LoRA and the Wan 2.1 LoRA are byte-identical as hosted:
+
+| Student file | SHA-256 (Hugging Face LFS) |
+| --- | --- |
+| Wan2.2 high-noise LoRA (`..._high_noise_lora_rank64_lightx2v_4step_1022`) | `887c3bdeb74e83859c920438e16ca31f39ab18ce189abc5f0e36f8348c5bbb19` |
+| Wan2.2 low-noise LoRA (`..._low_noise_lora_rank64_lightx2v_4step_1022`) | `8833bd4fd7c8eabebf0bc8ee5cfaf47f4f310ce116928a02c1adf8941dd4b0f1` |
+| Wan 2.1 full distilled model (`distill_models/distill_model.safetensors`) | `12869d6856085d97cbf502fecbed85d1a67ce108174f95d82547497522479599` |
+| Wan 2.1 LoRA (`loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64`) | `8833bd4fd7c8eabebf0bc8ee5cfaf47f4f310ce116928a02c1adf8941dd4b0f1` |
 
 ```bash
 # 1. generate (one arm, runs 1-4; finished clips are skipped on rerun)

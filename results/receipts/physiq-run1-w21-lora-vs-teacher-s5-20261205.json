@@ -1,0 +1,106 @@
+{
+ "a": [
+  "w21student4lora-bpp-run_01"
+ ],
+ "b": [
+  "w21teacher40-bpp-run_01"
+ ],
+ "resamples": 10000,
+ "seed": 0,
+ "ci_level": 95.0,
+ "verified_per_run": {
+  "w21student4lora-bpp": [
+   28.20351691873969
+  ],
+  "w21teacher40-bpp": [
+   26.433681338642483
+  ]
+ },
+ "verified_mean_sd": {
+  "w21student4lora-bpp": [
+   28.20351691873969,
+   null
+  ],
+  "w21teacher40-bpp": [
+   26.433681338642483,
+   null
+  ]
+ },
+ "contrast": {
+  "delta": 1.7698355800972099,
+  "ci": [
+   -1.7092244728302959,
+   5.527576582629248
+  ],
+  "ci_level": 95.0,
+  "setups_a_better": 35,
+  "setups_b_better": 31,
+  "setups": 66,
+  "reading": "inconclusive"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": 4.575816827025207,
+   "ci": [
+    -0.7157906952983143,
+    9.838638918148481
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 39,
+   "setups_b_better": 26,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": -2.4448707056043393,
+   "ci": [
+    -6.2212484898347045,
+    1.5633693672616522
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 30,
+   "setups_b_better": 36,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": 3.7638485896293066,
+   "ci": [
+    -0.5761810434101904,
+    8.385074701038903
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 34,
+   "setups_b_better": 31,
+   "setups": 66
+  },
+  "mse": {
+   "delta": 1.1845476093386687,
+   "ci": [
+    -2.880126148312696,
+    5.593333334243639
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 35,
+   "setups_b_better": 31,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "w21student4lora-bpp": 43.74821112973825,
+   "w21teacher40-bpp": 39.17239430271305
+  },
+  "spatiotemporal": {
+   "w21student4lora-bpp": 19.410087274515302,
+   "w21teacher40-bpp": 21.85495798011964
+  },
+  "weighted_spatial": {
+   "w21student4lora-bpp": 23.821153691902367,
+   "w21teacher40-bpp": 20.05730510227306
+  },
+  "mse": {
+   "w21student4lora-bpp": 25.834615578802843,
+   "w21teacher40-bpp": 24.650067969464175
+  }
+ },
+ "location_better_timing_worse": false
+}

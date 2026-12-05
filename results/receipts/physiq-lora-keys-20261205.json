@@ -1,0 +1,33 @@
+{
+ "lora": "lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v@9bedb7ceaf40:loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors",
+ "tensor_kinds": {
+  ".diff_b": 531,
+  ".lora_down.weight": 487,
+  ".lora_up.weight": 487,
+  ".diff": 244
+ },
+ "bases": {
+  "Wan-AI/Wan2.1-I2V-14B-480P@6b73f84e6637:diffusion_pytorch_model.safetensors.index.json": {
+   "lora_tensors": 1749,
+   "matched": 1749,
+   "no_target": 0,
+   "shape_mismatch": [],
+   "no_target_modules": {}
+  },
+  "Wan-AI/Wan2.2-I2V-A14B@206a9ee1b7bf:low_noise_model/diffusion_pytorch_model.safetensors.index.json": {
+   "lora_tensors": 1749,
+   "matched": 1459,
+   "no_target": 290,
+   "shape_mismatch": [],
+   "no_target_modules": {
+    "cross_attn.k_img": 120,
+    "cross_attn.norm_k_img": 40,
+    "cross_attn.v_img": 120,
+    "img_emb.proj.0": 2,
+    "img_emb.proj.1": 3,
+    "img_emb.proj.3": 3,
+    "img_emb.proj.4": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "a": [
+  "w21student4lora-bpp-run_01"
+ ],
+ "b": [
+  "w21teacher40s3-bpp-run_01"
+ ],
+ "resamples": 10000,
+ "seed": 0,
+ "ci_level": 95.0,
+ "verified_per_run": {
+  "w21student4lora-bpp": [
+   28.20351691873969
+  ],
+  "w21teacher40s3-bpp": [
+   26.864390029089837
+  ]
+ },
+ "verified_mean_sd": {
+  "w21student4lora-bpp": [
+   28.20351691873969,
+   null
+  ],
+  "w21teacher40s3-bpp": [
+   26.864390029089837,
+   null
+  ]
+ },
+ "contrast": {
+  "delta": 1.3391268896498607,
+  "ci": [
+   -2.1113940079874958,
+   5.062714373351786
+  ],
+  "ci_level": 95.0,
+  "setups_a_better": 34,
+  "setups_b_better": 32,
+  "setups": 66,
+  "reading": "inconclusive"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": 4.413781222409214,
+   "ci": [
+    -0.8291408478259725,
+    9.759127074472286
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 39,
+   "setups_b_better": 26,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": -3.3408938727048665,
+   "ci": [
+    -7.415517811276039,
+    0.861233603959287
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 28,
+   "setups_b_better": 38,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": 3.286324291838233,
+   "ci": [
+    -1.0860640971721747,
+    8.029545911369711
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 34,
+   "setups_b_better": 31,
+   "setups": 66
+  },
+  "mse": {
+   "delta": 0.9972959170568665,
+   "ci": [
+    -3.0612974990663844,
+    5.424543679228766
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 31,
+   "setups_b_better": 35,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "w21student4lora-bpp": 43.74821112973825,
+   "w21teacher40s3-bpp": 39.33442990732904
+  },
+  "spatiotemporal": {
+   "w21student4lora-bpp": 19.410087274515302,
+   "w21teacher40s3-bpp": 22.750981147220166
+  },
+  "weighted_spatial": {
+   "w21student4lora-bpp": 23.821153691902367,
+   "w21teacher40s3-bpp": 20.53482940006414
+  },
+  "mse": {
+   "w21student4lora-bpp": 25.834615578802843,
+   "w21teacher40s3-bpp": 24.837319661745973
+  }
+ },
+ "location_better_timing_worse": false
+}
