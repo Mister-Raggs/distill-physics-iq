@@ -1,0 +1,108 @@
+{
+ "a": [
+  "w21student4lora-bpp-run_01"
+ ],
+ "b": [
+  "w21teacher40-bpp-run_01",
+  "w21teacher40-bpp-run_02"
+ ],
+ "resamples": 10000,
+ "seed": 0,
+ "ci_level": 95.0,
+ "verified_per_run": {
+  "w21student4lora-bpp": [
+   28.20351691873969
+  ],
+  "w21teacher40-bpp": [
+   26.433681338642483,
+   27.285215778713816
+  ]
+ },
+ "verified_mean_sd": {
+  "w21student4lora-bpp": [
+   28.20351691873969,
+   null
+  ],
+  "w21teacher40-bpp": [
+   26.85944855867815,
+   0.6021257769883295
+  ]
+ },
+ "contrast": {
+  "delta": 1.344068360061544,
+  "ci": [
+   -1.8706501908792086,
+   4.76041812161861
+  ],
+  "ci_level": 95.0,
+  "setups_a_better": 35,
+  "setups_b_better": 31,
+  "setups": 66,
+  "reading": "inconclusive"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": 3.6493749371918462,
+   "ci": [
+    -1.1049227859735913,
+    8.280374434744237
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 40,
+   "setups_b_better": 25,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": -1.8149192288291331,
+   "ci": [
+    -5.630692131059805,
+    2.253017736192749
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 28,
+   "setups_b_better": 38,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": 2.790751944014339,
+   "ci": [
+    -0.9302732839980254,
+    6.7653392393072185
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 36,
+   "setups_b_better": 29,
+   "setups": 66
+  },
+  "mse": {
+   "delta": 0.7510657878691247,
+   "ci": [
+    -3.110631499616959,
+    4.961147279127179
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 37,
+   "setups_b_better": 29,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "w21student4lora-bpp": 43.74821112973825,
+   "w21teacher40-bpp": 40.09883619254641
+  },
+  "spatiotemporal": {
+   "w21student4lora-bpp": 19.410087274515302,
+   "w21teacher40-bpp": 21.22500650334444
+  },
+  "weighted_spatial": {
+   "w21student4lora-bpp": 23.821153691902367,
+   "w21teacher40-bpp": 21.03040174788803
+  },
+  "mse": {
+   "w21student4lora-bpp": 25.834615578802843,
+   "w21teacher40-bpp": 25.083549790933716
+  }
+ },
+ "location_better_timing_worse": false
+}

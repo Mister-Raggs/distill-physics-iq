@@ -1,0 +1,81 @@
+{
+ "a": "student4-bpp-run_01",
+ "b": "teacher40-bpp-run_01",
+ "resamples": 10000,
+ "seed": 0,
+ "verified": {
+  "student4-bpp-run_01": 34.04314428740028,
+  "teacher40-bpp-run_01": 33.38328478192583
+ },
+ "contrast": {
+  "delta": 0.6598595054744476,
+  "ci95": [
+   -1.534704184358308,
+   2.7661389322122525
+  ],
+  "setups_a_better": 40,
+  "setups_b_better": 26,
+  "setups": 66,
+  "reading": "inconclusive"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": 4.397252644868031,
+   "ci95": [
+    1.1083114501318614,
+    7.662836988269329
+   ],
+   "setups_a_better": 44,
+   "setups_b_better": 22,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": -4.213396253129256,
+   "ci95": [
+    -7.443448431141626,
+    -1.0324319650755185
+   ],
+   "setups_a_better": 22,
+   "setups_b_better": 44,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": 1.8273338047122476,
+   "ci95": [
+    -0.9708275083663394,
+    4.578683568173959
+   ],
+   "setups_a_better": 36,
+   "setups_b_better": 30,
+   "setups": 66
+  },
+  "mse": {
+   "delta": 0.6282478254467699,
+   "ci95": [
+    -1.1452650231302033,
+    2.3839116304431047
+   ],
+   "setups_a_better": 42,
+   "setups_b_better": 22,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "student4-bpp-run_01": 52.711116672455994,
+   "teacher40-bpp-run_01": 48.31386402758797
+  },
+  "spatiotemporal": {
+   "student4-bpp-run_01": 21.236534918194288,
+   "teacher40-bpp-run_01": 25.44993117132354
+  },
+  "weighted_spatial": {
+   "student4-bpp-run_01": 30.52130731115493,
+   "teacher40-bpp-run_01": 28.69397350644269
+  },
+  "mse": {
+   "student4-bpp-run_01": 31.703618247795912,
+   "teacher40-bpp-run_01": 31.075370422349135
+  }
+ }
+}

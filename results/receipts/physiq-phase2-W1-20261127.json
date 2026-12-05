@@ -1,0 +1,110 @@
+{
+ "a": [
+  "w21student4-bpp-run_01",
+  "w21student4-bpp-run_02"
+ ],
+ "b": [
+  "w21teacher40-bpp-run_01",
+  "w21teacher40-bpp-run_02"
+ ],
+ "resamples": 10000,
+ "seed": 0,
+ "ci_level": 95.0,
+ "verified_per_run": {
+  "w21student4-bpp": [
+   23.73391451525019,
+   23.409874186160287
+  ],
+  "w21teacher40-bpp": [
+   26.433681338642483,
+   27.285215778713816
+  ]
+ },
+ "verified_mean_sd": {
+  "w21student4-bpp": [
+   23.57189435070524,
+   0.2291311140773915
+  ],
+  "w21teacher40-bpp": [
+   26.85944855867815,
+   0.6021257769883295
+  ]
+ },
+ "contrast": {
+  "delta": -3.2875542079729088,
+  "ci": [
+   -6.299139483539367,
+   -0.20236853586704726
+  ],
+  "ci_level": 95.0,
+  "setups_a_better": 23,
+  "setups_b_better": 43,
+  "setups": 66,
+  "reading": "difference"
+ },
+ "sub_scores": {
+  "spatial": {
+   "delta": -3.387382085065295,
+   "ci": [
+    -8.389563410744577,
+    1.328401606174937
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 29,
+   "setups_b_better": 36,
+   "setups": 66
+  },
+  "spatiotemporal": {
+   "delta": -3.7155614176490466,
+   "ci": [
+    -6.682444418698947,
+    -0.81189894759926
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 25,
+   "setups_b_better": 41,
+   "setups": 66
+  },
+  "weighted_spatial": {
+   "delta": -1.9963393627225179,
+   "ci": [
+    -5.563817177750131,
+    1.6809831819690797
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 26,
+   "setups_b_better": 39,
+   "setups": 66
+  },
+  "mse": {
+   "delta": -4.050933966454776,
+   "ci": [
+    -7.557163976982243,
+    -0.3380345066324244
+   ],
+   "ci_level": 95.0,
+   "setups_a_better": 25,
+   "setups_b_better": 41,
+   "setups": 66
+  }
+ },
+ "sub_score_means": {
+  "spatial": {
+   "w21student4-bpp": 36.7114541074811,
+   "w21teacher40-bpp": 40.09883619254641
+  },
+  "spatiotemporal": {
+   "w21student4-bpp": 17.50944508569539,
+   "w21teacher40-bpp": 21.22500650334444
+  },
+  "weighted_spatial": {
+   "w21student4-bpp": 19.03406238516551,
+   "w21teacher40-bpp": 21.03040174788803
+  },
+  "mse": {
+   "w21student4-bpp": 21.032615824478945,
+   "w21teacher40-bpp": 25.083549790933716
+  }
+ },
+ "location_better_timing_worse": false
+}

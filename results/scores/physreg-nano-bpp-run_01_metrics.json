@@ -1,0 +1,19 @@
+{
+    "score_spatiotemporal": 0.3415493233907239,
+    "score_spatial": 0.5768205031817497,
+    "score_weighted_spatial": 0.40849458242059267,
+    "score_mse": 0.003801822390572391,
+    "final_score_raw": 0.4384863139404496,
+    "final_score_stable": 0.4384863139404496,
+    "final_score_orig": 0.4384863139404496,
+    "variance_mse": 0.0021595664983164982,
+    "variance_spatiotemporal_iou": 0.625171510942761,
+    "variance_spatial": 0.6671936758611291,
+    "variance_weighted_spatial": 0.573155835824122,
+    "final_score_view": 0.44051017973546475,
+    "score_spatiotemporal_view": 0.36614365134825155,
+    "score_spatial_view": 0.5783299376513445,
+    "score_weighted_spatial_view": 0.43949962262633524,
+    "score_mse_view": 0.37806750731592764,
+    "final_score_origround": 43.85
+}
