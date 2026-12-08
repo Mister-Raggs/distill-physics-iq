@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these score tables, please cite the paper."
+title: "distill-physics-iq: code and data for Different Students, Different Physics"
+authors:
+  - family-names: Kachroo
+    given-names: Raghav
+    affiliation: "University of California, San Diego"
+license: MIT
+repository-code: "https://github.com/Mister-Raggs/distill-physics-iq"
+preferred-citation:
+  type: article
+  title: "Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified"
+  authors:
+    - family-names: Kachroo
+      given-names: Raghav
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2612.09119"
+  url: "https://arxiv.org/abs/2612.09119"

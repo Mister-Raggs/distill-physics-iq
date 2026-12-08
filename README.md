@@ -2,7 +2,7 @@
 
 Code, pre-registration documents, per-clip scores and analysis receipts for the paper
 *Different Students, Different Physics: Teacher–Student Comparisons on Physics-IQ Verified*
-(arXiv: TODO).
+([arXiv:2612.09119](https://arxiv.org/abs/2612.09119)). The paper's v1 cites commit `31dcbe0` (tag `arxiv-v1`).
 
 ## What is here
 
@@ -69,4 +69,16 @@ are in the matching file under `results/receipts/`.
 ## License and citation
 
 MIT (see `LICENSE`), covering the code and our score tables and receipts. The Physics-IQ benchmark data and
-the model weights keep their own licenses. Citation: TODO once the arXiv entry exists.
+the model weights keep their own licenses.
+
+```bibtex
+@misc{kachroo2026students,
+  title         = {Different Students, Different Physics: Teacher--Student Comparisons on Physics-IQ Verified},
+  author        = {Kachroo, Raghav},
+  year          = {2026},
+  eprint        = {2612.09119},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.09119}
+}
+```
