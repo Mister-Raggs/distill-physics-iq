@@ -30,7 +30,7 @@ arms and options added later (checked to leave the existing arms' settings uncha
 Requirements: the official [Physics-IQ benchmark](https://github.com/google-deepmind/physics-IQ-benchmark)
 (scorer commit `3aa1141`) and its Verified dataset (gated on Hugging Face:
 `Anates-Labs-Research/Physics-IQ-Verified`), [LightX2V](https://github.com/ModelTC/LightX2V) at commit
-`58b8e25`, and one 48 GB GPU with about 128 GB of RAM (both 14B experts are kept in CPU memory).
+`77bb43d` (main as of 2026-11-05; v1 of the paper cites `58b8e25` in error, see below), and one 48 GB GPU with about 128 GB of RAM (both 14B experts are kept in CPU memory).
 
 Weights: `Wan-AI/Wan2.2-I2V-A14B`, `lightx2v/Wan2.2-Distill-Loras`
 (`wan2.2_i2v_A14b_{high,low}_noise_lora_rank64_lightx2v_4step_1022`), `Wan-AI/Wan2.1-I2V-14B-480P`,
@@ -65,6 +65,13 @@ Arms: `teacher40`, `student4` (Wan2.2); `w21teacher40`, `w21teacher40s3`, `w21st
 
 The analyses in the paper can be rerun from `results/scores/` alone; the exact command and output of each
 are in the matching file under `results/receipts/`.
+
+## Corrections
+
+- **LightX2V commit (2026-12-13).** All runs used LightX2V `77bb43d`, the head of `main` when the inference machine
+  cloned it on 2026-11-05. v1 of the paper cites `58b8e25`, which is the last commit touching `lightx2v/pipeline.py`
+  before that date, not the repository commit. The code paths used (schedulers, `utils.py`, the Wan pipeline) are
+  identical or differ only in cleanup code, so no result changes. Corrected in the next arXiv version.
 
 ## License and citation
 
